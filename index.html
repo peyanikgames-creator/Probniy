@@ -439,7 +439,7 @@
       <div class="max-w-md mx-auto">
         <article class="rounded-3xl bg-[#1C1C22] border border-white/[0.06] hover:border-pryanik-gold/45 transition p-4 flex flex-col shadow-xl group">
           <div class="relative rounded-2xl overflow-hidden aspect-[16/11] bg-[#121215] mb-5 cursor-pointer" onclick="openLightbox('img-card1')">
-            <img id="img-card1" src="img/shot-4.png.png" alt="BuildSim — Симулятор стройки" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-card1" src="img/shot-4.png.png" data-fallback="img/shot-4.png" onerror="handleImgFallback(this)" alt="BuildSim — Симулятор стройки" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
 
           <h3 class="font-bold text-lg text-white mb-1.5 px-1">
@@ -478,15 +478,15 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div class="relative rounded-2xl overflow-hidden aspect-video bg-[#121215] cursor-pointer group" onclick="openLightbox('img-shot1')">
-            <img id="img-shot1" src="img/shot-1.jpg.jpg" alt="Кадр студии 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-shot1" src="img/shot-1.jpg.jpg" data-fallback="img/shot-1.jpg" onerror="handleImgFallback(this)" alt="Кадр студии 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
 
           <div class="relative rounded-2xl overflow-hidden aspect-video bg-[#121215] cursor-pointer group" onclick="openLightbox('img-shot2')">
-            <img id="img-shot2" src="img/shot-2.jpg.jpg" alt="Кадр студии 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-shot2" src="img/shot-2.jpg.jpg" data-fallback="img/shot-2.jpg" onerror="handleImgFallback(this)" alt="Кадр студии 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
 
           <div class="relative rounded-2xl overflow-hidden aspect-video bg-[#121215] cursor-pointer group sm:col-span-2 lg:col-span-1" onclick="openLightbox('img-shot3')">
-            <img id="img-shot3" src="img/shot-3.jpg.jpg" alt="Кадр студии 3" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-shot3" src="img/shot-3.jpg.jpg" data-fallback="img/shot-3.jpg" onerror="handleImgFallback(this)" alt="Кадр студии 3" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
         </div>
       </div>
@@ -622,6 +622,13 @@
   <div id="toastMsg" class="fixed bottom-5 right-5 z-50 hidden px-5 py-3 rounded-full bg-pryanik-gold text-black font-bold text-xs shadow-2xl"></div>
 
   <script>
+    function handleImgFallback(img) {
+      if (img && !img.dataset.fallbackTried && img.dataset.fallback) {
+        img.dataset.fallbackTried = '1';
+        img.src = img.dataset.fallback;
+      }
+    }
+
     function showToast(text) {
       const toast = document.getElementById('toastMsg');
       toast.textContent = text;
