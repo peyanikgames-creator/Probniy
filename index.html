@@ -38,7 +38,6 @@
       overflow-x: hidden;
     }
 
-    /* Гигантская двухстрочная типографика */
     .hero-solid-text {
       font-family: 'Unbounded', sans-serif;
       font-weight: 900;
@@ -64,7 +63,6 @@
       }
     }
 
-    /* Мягкое парение для 3D-звёзд */
     @keyframes floatSlow {
       0%, 100% { transform: translateY(0px) rotate(0deg); }
       50% { transform: translateY(-10px) rotate(1.4deg); }
@@ -76,7 +74,6 @@
       animation: floatSlow 7s ease-in-out 1.5s infinite;
     }
 
-    /* Плавная левитация, 3D-параллакс и свечение для центрального джойстика */
     @keyframes gamepadLevitate {
       0%, 100% { transform: translateY(0px) rotateZ(-1.2deg); }
       50% { transform: translateY(-14px) rotateZ(1.4deg); }
@@ -101,7 +98,6 @@
       animation: pulseAura 4s ease-in-out infinite;
     }
 
-    /* Зацикленная бегущая строка внутри наклонных лент */
     @keyframes marqueeLeft {
       0% { transform: translate3d(0%, 0, 0); }
       100% { transform: translate3d(-50%, 0, 0); }
@@ -129,7 +125,6 @@
   <!-- ВЕРХНЯЯ НАВИГАЦИЯ -->
   <header class="sticky top-0 z-50 backdrop-blur-md bg-[#121215]/85 border-b border-white/[0.04]">
     <div class="max-w-7xl mx-auto px-3 sm:px-8 h-20 flex items-center justify-between gap-2 sm:gap-3">
-      <!-- Логотип студии PRYANIK с 2D надкусанным джойстиком без рамок -->
       <a href="#home" class="flex items-center gap-2 sm:gap-2.5 group shrink-0">
         <svg viewBox="0 0 64 48" class="w-8 h-8 sm:w-9 sm:h-9 transition-transform duration-300 group-hover:scale-105" aria-hidden="true">
           <defs>
@@ -161,7 +156,6 @@
         </span>
       </a>
 
-      <!-- Центральная плавающая пилюля навигации (видна на всех экранах) -->
       <nav id="top-nav-menu" class="flex items-center gap-0.5 sm:gap-1 p-1 sm:p-1.5 rounded-full bg-[#1E1E24] border border-white/[0.06] shadow-lg overflow-x-auto max-w-[54vw] sm:max-w-none">
         <a href="#home" data-nav-target="home" class="nav-pill-link px-2.5 sm:px-5 py-1.5 sm:py-2 rounded-full bg-pryanik-gold text-black font-bold text-[11px] sm:text-xs tracking-wide transition-all duration-300 whitespace-nowrap">
           Главная
@@ -177,7 +171,6 @@
         </a>
       </nav>
 
-      <!-- Правая кнопка связи -->
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
         <a href="#contact"
           class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-pryanik-gold hover:bg-pryanik-goldRich text-black font-bold text-[11px] sm:text-xs tracking-wide transition flex items-center gap-1.5 sm:gap-2 shadow-[0_0_24px_rgba(250,204,21,0.28)]">
@@ -196,7 +189,6 @@
     <div class="pointer-events-none absolute top-24 left-1/2 -translate-x-1/2 w-[560px] h-[340px] rounded-full bg-pryanik-gold/10 blur-[130px]"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-8 relative">
-      <!-- Двухстрочный гигантский заголовок на заднем плане -->
       <div class="relative z-0 text-center select-none pointer-events-none pt-2 sm:pt-4">
         <h1 class="hero-solid-text text-[14.5vw] sm:text-[13.5vw] lg:text-[156px]">
           PRYANIK
@@ -206,7 +198,6 @@
         </div>
       </div>
 
-      <!-- Центральный жёлтый джойстик-пряник с укусом, крошками и стиками, следящими за курсором -->
       <div class="relative z-10 -mt-[14vw] sm:-mt-[12.5vw] lg:-mt-[162px] flex justify-center gamepad-stage" id="hero-gamepad-stage">
         <div class="gamepad-aura pointer-events-none absolute top-1/2 left-1/2 w-[260px] sm:w-[410px] lg:w-[510px] h-[180px] sm:h-[260px] rounded-full bg-pryanik-gold/25 blur-3xl"></div>
 
@@ -234,11 +225,9 @@
 
               <g transform="rotate(-7 380 275)">
                 <g mask="url(#cookieBiteMask)">
-                  <!-- Бамперы -->
                   <path d="M170 132 C195 104, 245 102, 285 118 L275 144 L162 152 Z" fill="#CA8A04"/>
                   <path d="M590 132 C565 104, 515 102, 475 118 L485 144 L598 152 Z" fill="#CA8A04"/>
 
-                  <!-- Основной силуэт геймпада -->
                   <path d="M188 134
                            C236 124, 300 132, 380 132
                            C460 132, 524 124, 572 134
@@ -255,14 +244,12 @@
                   <path d="M205 144 C265 136, 495 136, 555 144" fill="none" stroke="#FEF9C3" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
                 </g>
 
-                <!-- Чёрная крестовина слева -->
                 <g transform="translate(215, 224)">
                   <path d="M-13 -36 H13 V-13 H36 V13 H13 V36 H-13 V13 H-36 V-13 H-13 Z"
                         fill="#121215" stroke="#121215" stroke-width="4" stroke-linejoin="round"/>
                   <circle cx="0" cy="0" r="5" fill="#27272A"/>
                 </g>
 
-                <!-- 4 чёрные кнопки справа -->
                 <g transform="translate(538, 224)" fill="#121215">
                   <circle cx="0" cy="-27" r="14"/>
                   <circle cx="27" cy="0" r="14"/>
@@ -270,11 +257,9 @@
                   <circle cx="-27" cy="0" r="14"/>
                 </g>
 
-                <!-- Две центральные кнопки -->
                 <rect x="342" y="206" width="22" height="9" rx="4.5" fill="#121215"/>
                 <rect x="396" y="206" width="22" height="9" rx="4.5" fill="#121215"/>
 
-                <!-- ЛЕВЫЙ ЧЁРНЫЙ СТИК (следит за курсором) -->
                 <g transform="translate(296, 286)">
                   <circle cx="0" cy="0" r="35" fill="#CA8A04" opacity="0.55"/>
                   <circle cx="0" cy="0" r="31" fill="#18181B"/>
@@ -285,7 +270,6 @@
                   </g>
                 </g>
 
-                <!-- ПРАВЫЙ ЧЁРНЫЙ СТИК (следит за курсором) -->
                 <g transform="translate(464, 286)">
                   <circle cx="0" cy="0" r="35" fill="#CA8A04" opacity="0.55"/>
                   <circle cx="0" cy="0" r="31" fill="#18181B"/>
@@ -296,7 +280,6 @@
                   </g>
                 </g>
 
-                <!-- Разлетающиеся пряничные кусочки -->
                 <g fill="#FACC15">
                   <path d="M556 96 C564 90, 576 94, 574 104 C572 112, 560 113, 554 106 Z">
                     <animateTransform attributeName="transform" type="translate" values="0,0; 5,-7; 0,0" dur="3.4s" repeatCount="indefinite"/>
@@ -320,7 +303,6 @@
         </div>
       </div>
 
-      <!-- Нижняя линия Hero -->
       <div class="relative z-20 -mt-4 sm:-mt-10 flex flex-col sm:flex-row items-center justify-between gap-6">
         <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3">
           <button type="button" onclick="openContactModal()"
@@ -343,7 +325,6 @@
   <section id="about" class="relative z-20 -mt-4">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="relative rounded-t-[36px] sm:rounded-t-[52px] rounded-b-[28px] bg-[#1C1C22] border border-white/[0.06] px-6 sm:px-14 py-14 sm:py-20 overflow-hidden shadow-2xl">
-        <!-- Левая 3D хром-звезда -->
         <div class="hidden md:block absolute -left-8 top-1/2 -translate-y-1/2 w-40 lg:w-52 pointer-events-none animate-float-slow opacity-95">
           <svg viewBox="0 0 200 200" class="w-full h-auto drop-shadow-[0_20px_35px_rgba(0,0,0,0.75)]">
             <defs>
@@ -359,7 +340,6 @@
           </svg>
         </div>
 
-        <!-- Правая 6-лучевая 3D хром-звезда -->
         <div class="hidden md:block absolute -right-8 top-1/2 -translate-y-1/2 w-40 lg:w-52 pointer-events-none animate-float-delayed opacity-95">
           <svg viewBox="0 0 200 200" class="w-full h-auto drop-shadow-[0_20px_35px_rgba(0,0,0,0.75)]">
             <defs>
@@ -376,7 +356,6 @@
           </svg>
         </div>
 
-        <!-- Центральный текст «О НАС» -->
         <div class="relative z-10 max-w-2xl mx-auto text-center">
           <h2 class="font-display font-black text-2xl sm:text-4xl uppercase tracking-wider text-white mb-6">
             О НАС
@@ -389,9 +368,8 @@
     </div>
   </section>
 
-  <!-- ЗАЦИКЛЕННЫЕ ПЕРЕКРЕЩИВАЮЩИЕСЯ ФИРМЕННЫЕ ЛЕНТЫ (без эмодзи) -->
+  <!-- ЗАЦИКЛЕННЫЕ ПЕРЕКРЕЩИВАЮЩИЕСЯ ФИРМЕННЫЕ ЛЕНТЫ -->
   <div class="relative py-12 sm:py-16 overflow-hidden select-none">
-    <!-- Нижняя диагональная лента -->
     <div class="-mx-10 bg-pryanik-goldDark/90 text-black py-3.5 transform -rotate-2 shadow-xl border-y border-black/20">
       <div class="ribbon-track-right font-display font-extrabold text-xs sm:text-sm uppercase tracking-widest">
         <div class="flex items-center gap-8 pr-8 shrink-0">
@@ -399,29 +377,28 @@
           <span>BUILDSIM</span><span>◆</span>
           <span>INDIE STUDIO</span><span>◆</span>
           <span>STEAM RELEASE</span><span>◆</span>
-          <span>NO GRIND • PURE FUN</span><span>◆</span>
+          <span>ЗАВОРАЖИВАЮЩИЙ ГЕЙМПЛЕЙ</span><span>◆</span>
           <span>PRYANIK GAMES</span><span>◆</span>
           <span>BUILDSIM</span><span>◆</span>
           <span>INDIE STUDIO</span><span>◆</span>
           <span>STEAM RELEASE</span><span>◆</span>
-          <span>NO GRIND • PURE FUN</span><span>◆</span>
+          <span>ЗАВОРАЖИВАЮЩИЙ ГЕЙМПЛЕЙ</span><span>◆</span>
         </div>
         <div class="flex items-center gap-8 pr-8 shrink-0" aria-hidden="true">
           <span>PRYANIK GAMES</span><span>◆</span>
           <span>BUILDSIM</span><span>◆</span>
           <span>INDIE STUDIO</span><span>◆</span>
           <span>STEAM RELEASE</span><span>◆</span>
-          <span>NO GRIND • PURE FUN</span><span>◆</span>
+          <span>ЗАВОРАЖИВАЮЩИЙ ГЕЙМПЛЕЙ</span><span>◆</span>
           <span>PRYANIK GAMES</span><span>◆</span>
           <span>BUILDSIM</span><span>◆</span>
           <span>INDIE STUDIO</span><span>◆</span>
           <span>STEAM RELEASE</span><span>◆</span>
-          <span>NO GRIND • PURE FUN</span><span>◆</span>
+          <span>ЗАВОРАЖИВАЮЩИЙ ГЕЙМПЛЕЙ</span><span>◆</span>
         </div>
       </div>
     </div>
 
-    <!-- Верхняя пересекающая диагональная лента -->
     <div class="-mx-10 -mt-8 bg-pryanik-gold text-black py-3.5 transform rotate-2 shadow-2xl border-y border-black/25">
       <div class="ribbon-track-left font-display font-black text-xs sm:text-sm uppercase tracking-widest">
         <div class="flex items-center gap-8 pr-8 shrink-0">
@@ -450,7 +427,7 @@
     </div>
   </div>
 
-  <!-- СЕКЦИЯ «ПРОЕКТЫ» (1 карточка BuildSim) -->
+  <!-- СЕКЦИЯ «ПРОЕКТЫ» -->
   <section id="projects" class="py-10 sm:py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-8">
       <div class="text-center mb-10 sm:mb-14">
@@ -461,8 +438,8 @@
 
       <div class="max-w-md mx-auto">
         <article class="rounded-3xl bg-[#1C1C22] border border-white/[0.06] hover:border-pryanik-gold/45 transition p-4 flex flex-col shadow-xl group">
-          <div class="relative rounded-2xl overflow-hidden aspect-[16/11] bg-[#121215] mb-5">
-            <img id="img-card1" src="shot-4.jpg.png" alt="BuildSim — Симулятор стройки" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="relative rounded-2xl overflow-hidden aspect-[16/11] bg-[#121215] mb-5 cursor-pointer" onclick="openLightbox('img-card1')">
+            <img id="img-card1" src="дл сайта/shot-4.jpg.png" alt="BuildSim — Симулятор стройки" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
 
           <h3 class="font-bold text-lg text-white mb-1.5 px-1">
@@ -501,15 +478,15 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div class="relative rounded-2xl overflow-hidden aspect-video bg-[#121215] cursor-pointer group" onclick="openLightbox('img-shot1')">
-            <img id="img-shot1" src="shot-1.jpg" alt="Кадр студии 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-shot1" src="дл сайта/shot-1.jpg" alt="Кадр студии 1" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
 
           <div class="relative rounded-2xl overflow-hidden aspect-video bg-[#121215] cursor-pointer group" onclick="openLightbox('img-shot2')">
-            <img id="img-shot2" src="shot-2.jpg" alt="Кадр студии 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-shot2" src="дл сайта/shot-2.jpg" alt="Кадр студии 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
 
           <div class="relative rounded-2xl overflow-hidden aspect-video bg-[#121215] cursor-pointer group sm:col-span-2 lg:col-span-1" onclick="openLightbox('img-shot3')">
-            <img id="img-shot3" src="shot-3.jpg" alt="Кадр студии 3" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <img id="img-shot3" src="дл сайта/shot-3.jpg" alt="Кадр студии 3" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
         </div>
       </div>
@@ -554,9 +531,7 @@
         <span>• Инди-студия разработки игр</span>
       </div>
 
-      <!-- 6 активных логотипов соцсетей: подставьте свои ссылки в href="..." -->
       <div class="flex flex-wrap items-center justify-center gap-3" aria-label="Социальные сети студии PRYANIK GAMES">
-        <!-- 1. Discord -->
         <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord PRYANIK GAMES" title="Discord"
            class="w-10 h-10 rounded-full bg-[#1C1C22] border border-white/10 hover:border-pryanik-gold text-zinc-300 hover:text-pryanik-gold flex items-center justify-center transition duration-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.35)] hover:-translate-y-0.5">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -564,7 +539,6 @@
           </svg>
         </a>
 
-        <!-- 2. VK -->
         <a href="https://vk.com" target="_blank" rel="noopener noreferrer" aria-label="VK PRYANIK GAMES" title="ВКонтакте"
            class="w-10 h-10 rounded-full bg-[#1C1C22] border border-white/10 hover:border-pryanik-gold text-zinc-300 hover:text-pryanik-gold flex items-center justify-center transition duration-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.35)] hover:-translate-y-0.5">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -572,7 +546,6 @@
           </svg>
         </a>
 
-        <!-- 3. YouTube -->
         <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube PRYANIK GAMES" title="YouTube"
            class="w-10 h-10 rounded-full bg-[#1C1C22] border border-white/10 hover:border-pryanik-gold text-zinc-300 hover:text-pryanik-gold flex items-center justify-center transition duration-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.35)] hover:-translate-y-0.5">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -580,7 +553,6 @@
           </svg>
         </a>
 
-        <!-- 4. Steam -->
         <a href="https://store.steampowered.com" target="_blank" rel="noopener noreferrer" aria-label="Steam PRYANIK GAMES" title="Steam"
            class="w-10 h-10 rounded-full bg-[#1C1C22] border border-white/10 hover:border-pryanik-gold text-zinc-300 hover:text-pryanik-gold flex items-center justify-center transition duration-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.35)] hover:-translate-y-0.5">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -588,7 +560,6 @@
           </svg>
         </a>
 
-        <!-- 5. X (Twitter) -->
         <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) PRYANIK GAMES" title="X (Twitter)"
            class="w-10 h-10 rounded-full bg-[#1C1C22] border border-white/10 hover:border-pryanik-gold text-zinc-300 hover:text-pryanik-gold flex items-center justify-center transition duration-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.35)] hover:-translate-y-0.5">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -596,7 +567,6 @@
           </svg>
         </a>
 
-        <!-- 6. Bluesky -->
         <a href="https://bsky.app" target="_blank" rel="noopener noreferrer" aria-label="Bluesky PRYANIK GAMES" title="Bluesky"
            class="w-10 h-10 rounded-full bg-[#1C1C22] border border-white/10 hover:border-pryanik-gold text-zinc-300 hover:text-pryanik-gold flex items-center justify-center transition duration-300 hover:shadow-[0_0_20px_rgba(250,204,21,0.35)] hover:-translate-y-0.5">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
@@ -707,7 +677,6 @@
       const stickLeft = document.getElementById('gamepad-stick-left');
       const stickRight = document.getElementById('gamepad-stick-right');
 
-      // Слежение чёрных стиков джойстика за курсором мыши
       window.addEventListener('mousemove', (e) => {
         if (!stickLeft || !stickRight || !tiltWrapper) return;
         const rect = tiltWrapper.getBoundingClientRect();
@@ -729,7 +698,6 @@
         stickRight.style.transform = transformVal;
       });
 
-      // Лёгкий 3D-наклон корпуса джойстика при наведении
       if (heroSection && tiltWrapper) {
         heroSection.addEventListener('mousemove', (e) => {
           const rect = heroSection.getBoundingClientRect();
@@ -744,7 +712,6 @@
         });
       }
 
-      // Автоматическая подсветка активного раздела в верхнем меню при прокрутке
       const navLinks = document.querySelectorAll('.nav-pill-link');
       const sectionIds = ['home', 'about', 'projects', 'community'];
       const sections = sectionIds
@@ -774,7 +741,6 @@
           }
         }
 
-        // Если пользователь доскроллил до самого низа страницы, подсвечиваем последний раздел
         if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
           currentSectionId = sectionIds[sectionIds.length - 1];
         }
